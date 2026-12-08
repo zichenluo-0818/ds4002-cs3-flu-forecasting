@@ -7,7 +7,7 @@ You are the junior analyst for a fictional national respiratory-illness briefing
 ## Start here
 
 1. Read the [Hook](Hook.pdf) and the [Student Rubric](Rubric.pdf).
-2. Skim the [FluView explainer](Supplemental-Materials/01-FluView-Explainer.pdf) and the [technical reading](Supplemental-Materials/02-Forecast-Evaluation-Reading.pdf).
+2. Read the [CDC FluView excerpt](Supplemental-Materials/01-CDC-Outpatient-Illness-Surveillance.pdf) and the [technical reading](Supplemental-Materials/02-Forecast-Evaluation-Reading.pdf). The [case study explainer](Supplemental-Materials/01-FluView-Explainer.pdf) is optional.
 3. Review the [data dictionary](Data/README.md). Use the 208 historical weeks to fit the provided models and evaluate them on the same 53 weeks of 2025-26.
 
 ## Run the starter code
@@ -34,6 +34,6 @@ This exercise fixes model specifications and coefficients using the history bloc
 
 ## Credits and references
 
-The case study adapts *Forecasting Weekly Influenza-Like Illness Visits*, DS 4002 Project 2 by The Pink Tigers (Shawn Chen, Arya Rajesh, Zichen Luo and Camila Janada). The project repository's [MIT license](LICENSE.md) is included. The data originate with [CDC FluView Interactive](https://www.cdc.gov/fluview/overview/fluview-interactive.html).
+The case study adapts *Forecasting Weekly Influenza-Like Illness Visits*, DS 4002 Project 2 by The Pink Tigers (Shawn Chen, Arya Rajesh, Zichen Luo and Camila Janada). The [upstream MIT notice](LICENSE.md) applies to material reused from Project 2. The Lutz et al. article excerpt is licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data originate with [CDC FluView Interactive](https://www.cdc.gov/fluview/overview/fluview-interactive.html).
 
 See the [reading list](Supplemental-Materials/README.md) for data context and forecast evaluation. This historical classroom exercise uses aggregate surveillance data and is independent of CDC.
